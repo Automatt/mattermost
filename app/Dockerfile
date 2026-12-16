@@ -2,7 +2,7 @@ FROM alpine:3.19
 
 # Some ENV variables
 ENV PATH="/mattermost/bin:${PATH}"
-ENV MM_VERSION=12.0.0
+ENV MM_VERSION=12.2.0
 
 # Build argument to set Mattermost edition
 ARG edition=enterprise
